@@ -178,3 +178,127 @@ header .icons i:hover{
 .button:hover span{
     transform: translateX(12px);
 }
+#products{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 120px;
+}
+
+#products h1{
+    display: inline-block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color:#6c14d0;
+    font-family: "Anton", sans-serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 25px;
+} 
+
+
+.product-cards{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.card{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 80px;
+    width: 18rem;
+    background-color: white;
+    box-shadow: 0 4px 10px #6c14d0;
+    margin: 0 20px 30px;
+    border-radius: 16px;
+    transition: 0.6s;
+    padding: 15px;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+
+.card .reaction-icons{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 10px;
+    right: 0;
+    opacity: 0;
+    transition: 0.6s ease;
+    cursor: pointer;
+}
+
+.card:hover .reaction-icons{
+    opacity: 1;
+    right: 10px;
+}
+.card .reaction-icons i{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 5px;
+    border: 1px solid rgb(110, 101, 101);
+    padding: 5px;
+    border-radius: 16px;
+    transition: 0.5s;
+}
+
+.card .reaction-icons i:hover{
+    font-size: 2rem;
+    color: #c72092;
+}
+.products-image img{
+    width: 120px;
+    height: auto;
+}
+
+.products-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.products-text h2{
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 3px;
+    background: linear-gradient(to right, #c72092, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.products-text p {
+    color: rgb(110, 101, 101);
+    margin-bottom: 10px;
+}
+
+.products-text span{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+
+.stars-icon{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 10px;
+    color: 	rgb(255, 215, 0);
+    cursor: pointer;
+}
+
+#products .button{
+    margin: 10px;
+    width: 50%;
+}
