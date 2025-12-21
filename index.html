@@ -279,7 +279,7 @@
         <h1>About</h1>
         <div class="about-contents">
             <div class="about-contents">
-                <div class="small-images">
+                <div class="small-images" id="small-images">
                     <img src="images/red_shoes1.png" >
                     <img src="images/red_shoes2.png">
                     <img src="images/red_shoes3.png">
@@ -299,7 +299,24 @@
         <div class="about-button">
             <a href="#">Shop Now</a>
         </div>
-        <!-- باقي js علشان لما اضغط علي الصور الصغيرة تعرض مكان الكبيرة -->
     </section>
+
+    <script>
+        const images = document.querySelectorAll("#small-images img");
+        let mainImage = document.querySelector(".big-image img");
+        images.forEach(image => {
+            image.addEventListener('click',()=>{
+                mainImage.classList.add("fade")
+
+
+                setTimeout(()=>{
+                    mainImage.src = image.src;
+                    mainImage.classList.remove("fade")
+                },200)
+            })            
+        });
+
+
+    </script>
     </body>
 </html>

@@ -3,6 +3,10 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
+}
+body{
+    overflow-x: hidden;
 }
 
 html{
@@ -336,6 +340,7 @@ header .icons i:hover{
     margin-right: 15px;
     border-radius: 10px;
     opacity: 0.7;
+    cursor: pointer;
 }
 .big-image{
     display: flex;
@@ -352,8 +357,12 @@ header .icons i:hover{
 .big-image img{
     width: 90%;
     height: 80%;
+    transition: opacity 0.3s ease, transform 0.3s ease;
 }
-
+.big-image img.fade{
+    opacity: 0;
+    transform: scale(0.95);
+}
 .about-text{
     width: 450px;
     height: 400px;
