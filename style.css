@@ -421,15 +421,15 @@ header .icons i:hover{
 
 .review-cards{
     display:flex;
-    flex-wrap: wrap;
+    flex-direction: column;
     justify-content: space-between;
-    gap: 30px;
     width: 100%;
     margin-top: 30px;
 }
 
 .review-card{
-    width: 420px;
+    width: 90%;
+    min-height: 50px;
     margin: 15px;
     background-color: #fff;
     border-radius: 18px;
@@ -444,7 +444,7 @@ header .icons i:hover{
 .customer-details{
     display: flex;
     align-items: center;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .customer-image img{
@@ -472,8 +472,7 @@ header .icons i:hover{
 }
 
 .customer-comment{
-    border-top:1px solid #eee ;
-    padding-top: 15px;
+    padding-top: 10px;
 }
 
 .customer-comment p{
