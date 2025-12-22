@@ -183,7 +183,8 @@ header .icons i:hover{
     transform: translateX(12px);
 }
 #products,
-#about
+#about,
+#review
 {
     display: flex;
     flex-direction: column;
@@ -192,11 +193,16 @@ header .icons i:hover{
 }
 
 #products h1,
-#about h1{
+#about h1,
+#review h1
+{
     display: inline-block;
     font-size: 2.5rem;
     font-weight: 700;
-    color:#6c14d0;
+    background: linear-gradient(to right, #c72092, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     font-family: "Anton", sans-serif;
     letter-spacing: 3px;
     text-transform: uppercase;
@@ -403,4 +409,75 @@ header .icons i:hover{
 
 .about-button:hover a{
     color: white;
+}
+
+
+#review h1 span{
+    background: linear-gradient(to right, #020202, #000000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.review-cards{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.review-card{
+    width: 420px;
+    margin: 15px;
+    background-color: #fff;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.4s ease;
+}
+.review-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(108,20,208,0.35);
+}
+.customer-details{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.customer-image img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #c72092;
+}
+
+.customer-info{
+    margin: 15px;
+}
+
+.customer-info span{
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+}
+
+
+.customer-info .stars-icon{
+    font-size: 1.2rem;
+    color: gold;
+}
+
+.customer-comment{
+    border-top:1px solid #eee ;
+    padding-top: 15px;
+}
+
+.customer-comment p{
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #555;
 }
