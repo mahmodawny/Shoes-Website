@@ -623,3 +623,63 @@ label{
 .social-images img:hover{
     transform: scale(1.1);
 }
+
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 200px;
+    background-color: rgb(219, 212, 212);
+    
+}
+.contact h2,.get-help h2,.our-stores h2,.follow-us h2,.newsletter h2{
+    color:#6c14d0;
+    margin: 20px;
+}
+
+
+.contact ,.get-help,.our-stores,.follow-us,.newsletter{
+    display: flex;
+    flex-direction: column;
+    margin:10px 20px;
+    color: #000;
+    align-items: center;
+    font-size: 1rem;
+   
+}
+.contacts{
+    display: flex;
+    margin: 10px 20px;
+}
+.contacts i{
+    margin-right: 5px;
+}
+
+
+.get-help span ,.our-stores span{
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.follow-us .social-icons i{
+    font-size: 1.2rem;
+}
+
+
+.newsletter input{
+    width: 100%;
+    height: 50px;
+    padding: 0 15px 0 15px;
+    border-radius: 10px;
+    background-color: rgb(197, 189, 189);
+    outline: none;
+    border: none;
+}
+
+.newsletter .button{
+    margin-top: 30px;
+    width: 90%;
+    height: 30px;
+    padding: 10px;
+}
